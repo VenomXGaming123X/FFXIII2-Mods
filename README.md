@@ -2,15 +2,17 @@
 
 Original **FINAL FANTASY XIII-2 (PC)** mods created by **VenomXGaming123**, engineered to run cleanly together with **Poneglyph Mod Loader** without conflicts.
 
-<p align="center">
-  <a href="https://youtube.com" target="_blank">
-    <img src="assets/banner.png" alt="VenomXGaming123 - Ko-fi, TikTok, YouTube" width="100%" />
+### Content Channels
+* <a href="https://youtube.com" target="_blank"><img src="assets/youtube.png" alt="YouTube" width="28" align="absmiddle" /> **YouTube — https://youtube.com**</a>
+* <a href="https://tiktok.com" target="_blank"><img src="assets/tiktok.png" alt="TikTok" width="28" align="absmiddle" /> **TikTok — https://tiktok.com**</a>
+
+### Support & Donations
+<p align="left">
+  <a href="https://ko-fi.com" target="_blank">
+    <img src="assets/kofi.png" alt="Support on Ko-fi" width="48" align="absmiddle" />
+    &nbsp; <b>Support the Project on Ko-fi — https://ko-fi.com</b>
   </a>
 </p>
-
-* <a href="https://ko-fi.com" target="_blank"><img src="assets/kofi.png" alt="Ko-fi" width="24" align="absmiddle" /> <b>https://ko-fi.com</b></a>
-* <a href="https://tiktok.com" target="_blank"><img src="assets/tiktok.png" alt="TikTok" width="24" align="absmiddle" /> <b>https://tiktok.com</b></a>
-* <a href="https://youtube.com" target="_blank"><img src="assets/youtube.png" alt="YouTube" width="24" align="absmiddle" /> <b>https://youtube.com</b></a>
 
 > **Requirement:** These mods require **[Poneglyph Mod Loader](https://github.com)** to load into `FINAL FANTASY XIII-2`.
 
