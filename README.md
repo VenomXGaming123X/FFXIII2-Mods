@@ -4,13 +4,13 @@
 Original **FINAL FANTASY XIII-2 (PC)** mods created by **VenomXGaming123**, engineered to run cleanly together with **Poneglyph Mod Loader** without conflicts.
 
 ### Content Channels
-* <a href="https://youtube.com" target="_blank"><img src="assets/youtube.png" alt="YouTube" width="28" align="absmiddle" /> **youtube.com/@VenomXGaming123**</a>
-* <a href="https://tiktok.com" target="_blank"><img src="assets/tiktok.png" alt="TikTok" width="28" align="absmiddle" /> **tiktok.com/@venomxgaming_123**</a>
+* <a href="https://youtube.com" target="_blank"><img src="assets/youtube.png" alt="YouTube" width="36" align="absmiddle" /> **youtube.com/@VenomXGaming123**</a>
+* <a href="https://tiktok.com" target="_blank"><img src="assets/tiktok.png" alt="TikTok" width="36" align="absmiddle" /> **tiktok.com/@venomxgaming_123**</a>
 
 ### Support & Donations
 <p align="left">
   <a href="https://ko-fi.com" target="_blank">
-    <img src="assets/kofi.png" alt="Support on Ko-fi" width="48" align="absmiddle" />
+    <img src="assets/kofi.png" alt="Support on Ko-fi" width="50" align="absmiddle" />
     &nbsp; <b>ko-fi.com/venomxgaming123</b>
   </a>
 </p>
