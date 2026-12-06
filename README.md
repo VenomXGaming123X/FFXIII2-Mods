@@ -3,31 +3,14 @@
 Original **FINAL FANTASY XIII-2 (PC)** mods created by **VenomXGaming123**, engineered to run cleanly together with **Poneglyph Mod Loader** without conflicts.
 
 <p align="center">
-  <img src="assets/banner.png" alt="VenomXGaming123 One Piece Banner" width="100%" />
+  <a href="https://youtube.com" target="_blank">
+    <img src="assets/banner.png" alt="VenomXGaming123 - Ko-fi, TikTok, YouTube" width="100%" />
+  </a>
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <a href="https://ko-fi.com" target="_blank">
-        <img src="assets/kofi.png" alt="Ko-fi" width="36" align="absmiddle" />
-        &nbsp;<b>ko-fi.com/venomxgaming123</b>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://tiktok.com" target="_blank">
-        <img src="assets/tiktok.png" alt="TikTok" width="36" align="absmiddle" />
-        &nbsp;<b>tiktok.com/@venomxgaming_123</b>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://youtube.com" target="_blank">
-        <img src="assets/youtube.png" alt="YouTube" width="36" align="absmiddle" />
-        &nbsp;<b>youtube.com/@VenomXGaming123</b>
-      </a>
-    </td>
-  </tr>
-</table>
+* <a href="https://ko-fi.com" target="_blank"><img src="assets/kofi.png" alt="Ko-fi" width="24" align="absmiddle" /> <b>https://ko-fi.com</b></a>
+* <a href="https://tiktok.com" target="_blank"><img src="assets/tiktok.png" alt="TikTok" width="24" align="absmiddle" /> <b>https://tiktok.com</b></a>
+* <a href="https://youtube.com" target="_blank"><img src="assets/youtube.png" alt="YouTube" width="24" align="absmiddle" /> <b>https://youtube.com</b></a>
 
 > **Requirement:** These mods require **[Poneglyph Mod Loader](https://github.com)** to load into `FINAL FANTASY XIII-2`.
 
@@ -66,5 +49,4 @@ All mods below are original creations by **VenomXGaming123**:
 
 ## Support the Project
 
-A little support goes a long way! If you enjoy these mods and want to fuel future updates and new releases, you can support the project at **[ko-fi.com/venomxgaming123](https://ko-fi.com)**.
-
+A little support goes a long way! If you enjoy these mods and want to fuel future updates and new releases, you can support the project at **[https://ko-fi.com](https://ko-fi.com)**.
