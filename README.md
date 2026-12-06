@@ -10,7 +10,7 @@ Original **FINAL FANTASY XIII-2 (PC)** mods created by **VenomXGaming123**, engi
 ### Support & Donations
 <p align="left">
   <a href="https://ko-fi.com" target="_blank">
-    <img src="assets/kofi.png" alt="Support on Ko-fi" width="50" align="absmiddle" />
+    <img src="assets/kofi.png" alt="Support on Ko-fi" width="60" align="absmiddle" />
     &nbsp; <b>ko-fi.com/venomxgaming123</b>
   </a>
 </p>
