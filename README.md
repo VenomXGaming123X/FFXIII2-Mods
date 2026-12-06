@@ -2,9 +2,10 @@
 
 Original **FINAL FANTASY XIII-2 (PC)** mods created by **VenomXGaming123**, engineered to run cleanly together with **Poneglyph Mod Loader** without conflicts.
 
-[![YouTube](https://shields.io)](https://youtube.com)
-[![TikTok](https://shields.io)](https://tiktok.com)
-[![Ko-fi](https://shields.io)](https://ko-fi.com)
+### Official Links & Support
+* ▶️ **YouTube:** [https://youtube.com](https://youtube.com)
+* 🎵 **TikTok:** [https://tiktok.com](https://tiktok.com)
+* ☕ **Support on Ko-fi:** [https://ko-fi.com](https://ko-fi.com)
 
 > **Requirement:** These mods require **[Poneglyph Mod Loader](https://github.com)** to load into `FINAL FANTASY XIII-2`.
 
