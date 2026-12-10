@@ -44,12 +44,13 @@ All mods below are original creations by **VenomXGaming123**:
 
 ## How to Download & Install
 
-1. Install **[Poneglyph Mod Loader](https://github.com)** first.
+1. Install **[Poneglyph Mod Loader](https://github.com/VenomXGaming123X/Poneglyph/releases)** first.
 2. Go to the **[Releases](https://github.com)** section on the right side of this repository.
 3. Download the individual mod `.zip` archives you want to use and follow the included `Read_Me.txt` inside each package.
 4. Launch the game and enjoy!
 
 ---
+
 
 ## License & Usage Terms
 
